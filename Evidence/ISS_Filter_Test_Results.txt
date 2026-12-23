@@ -1,0 +1,28 @@
+ISS Live Tracker - Controlled Filter Test
+
+Filter rule:
+latitude >= 0
+
+Test input:
+4 genuine saved ISS API responses.
+
+Kept:
+1 record
+File: iss_sample_positive.json
+Relationship: northern_hemisphere
+
+Dropped:
+3 records
+Files:
+iss_sample_1.json
+iss_sample_2.json
+iss_sample_3.json
+Relationship: unmatched
+
+Total records: 4
+Kept: 1
+Dropped: 3
+
+Verification:
+Individual NiFi Data Provenance events were inspected
+to confirm the filenames and routing relationships.

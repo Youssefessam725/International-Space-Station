@@ -1,0 +1,2 @@
+Topic: iss-positions	TopicId: viouNvN6QS-jBnLreP6Kow	PartitionCount: 1	ReplicationFactor: 1	Configs: segment.bytes=1073741824
+	Topic: iss-positions	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
